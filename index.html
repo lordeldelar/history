@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شرح فصول مراجعة التاريخ | الصف الثالث الثانوي 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&family=Reem+Kufi:wght@400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    :root{
+      --bg-light:#fdfaf6;
+      --paper:#fffcf8;
+      --ink:#2c231e;
+      --primary:#1a4a7a;
+      --primary-light:#2563a8;
+      --accent:#c0882a;
+      --accent-light:#d4a845;
+      --soft-border:#d4c9b8;
+      --muted:#6b5e4f;
+      --glass-bg:rgba(255,252,248,0.75);
+      --dark-bg:#0d1520;
+      --dark-paper:#111c2e;
+      --dark-ink:#e8f0fa;
+      --gold:#d4a845;
+      --red:#a83232;
+      --teal:#1a7a6e;
+      --cream:#f5ebe0;
+    }
+    body.dark{
+      --bg-light:#0d1520;
+      --paper:#111c2e;
+      --ink:#e8f0fa;
+      --soft-border:#2a3a55;
+      --muted:#8899bb;
+      --glass-bg:rgba(17,28,46,0.85);
+    }
+    body{
+      background:var(--bg-light);
+      color:var(--ink);
+      font-family:'Cairo',sans-serif;
+      font-size:17px;
+      line-height:1.85;
+      overflow-x:hidden;
+      transition:background 0.3s,color 0.3s;
+    }
+    h1,h2,h3,h4{font-family:'Tajawal',sans-serif;}
+
+    /* ===== BRAND BAR ===== */
+    .brand-bar{
+      width:100%;
+      background:var(--dark-bg);
+      padding:14px 20px 10px;
+      text-align:center;
+      border-bottom:1px solid rgba(26,74,122,0.4);
+    }
+    .brand-name{
+      font-family:'Reem Kufi',sans-serif;
+      font-size:clamp(22px,6vw,48px);
+      font-weight:700;
+      letter-spacing:6px;
+      display:inline-block;
+      background:linear-gradient(90deg,var(--primary-light),var(--gold),var(--teal),var(--accent),var(--primary-light));
+      background-size:300% auto;
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      background-clip:text;
+      animation:brandShine 4s linear infinite;
+    }
+    .brand-line{
+      height:2px;
+      background:linear-gradient(90deg,transparent,var(--accent),var(--primary),var(--teal),transparent);
+      margin-top:8px;
+      animation:lineGlow 2.5s ease-in-out infinite alternate;
+    }
+    @keyframes brandShine{0%{background-position:0% center;}100%{background-position:300% center;}}
+    @keyframes lineGlow{from{opacity:0.4;}to{opacity:1;}}
+
+    /* ===== CUSTOM HEADER ===== */
+    .custom-header{
+      background-color:var(--dark-bg);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      width:100%;
+      padding:18px 24px;
+      box-sizing:border-box;
+      border-bottom:1px solid rgba(212,168,69,0.2);
+    }
+    .image-group{display:flex;flex-direction:column;align-items:center;gap:8px;}
+    .rotating-img{
+      width:80px;height:80px;
+      border-radius:50%;
+      object-fit:cover;
+      border:2px solid var(--gold);
+      box-shadow:0 0 18px rgba(212,168,69,0.5);
+      animation:spin 12s linear infinite;
+      cursor:pointer;
+      background:var(--dark-paper);
+    }
+    @keyframes spin{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+    .img-caption{color:var(--ink);font-size:13px;font-weight:bold;}
+    .animated-text{
+      background:linear-gradient(to right,var(--accent),var(--primary-light),var(--teal),var(--gold),var(--accent));
+      background-size:300% auto;
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      font-weight:bold;
+      display:inline-block;
+      animation:flowColors 4s linear infinite;
+      font-family:'Reem Kufi',sans-serif;
+    }
+    @keyframes flowColors{0%{background-position:0% center;}100%{background-position:300% center;}}
+
+    /* ===== COVER ===== */
+    .cover{
+      min-height:90vh;
+      background:linear-gradient(145deg,#0d1520 0%,#121e35 40%,#0f2218 80%,#0d1520 100%);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+      overflow:hidden;
+      padding:60px 20px;
+    }
+    .cover-grid{
+      position:absolute;
+      inset:0;
+      background-image:radial-gradient(circle at 25% 40%,rgba(26,74,122,0.18) 0%,transparent 35%),
+                        radial-gradient(circle at 80% 60%,rgba(212,168,69,0.12) 0%,transparent 35%),
+                        radial-gradient(circle at 55% 15%,rgba(26,122,110,0.1) 0%,transparent 30%);
+    }
+    /* Animated lines background */
+    .cover::before{
+      content:'';
+      position:absolute;
+      inset:0;
+      background-image:repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 40px,
+        rgba(26,74,122,0.04) 40px,
+        rgba(26,74,122,0.04) 41px
+      );
+    }
+    .cover-badge{
+      border:1px solid rgba(212,168,69,0.7);
+      padding:6px 24px;
+      font-size:13px;
+      letter-spacing:3px;
+      color:var(--gold);
+      margin-bottom:28px;
+      font-weight:700;
+      background:rgba(0,0,0,0.3);
+      backdrop-filter:blur(6px);
+      border-radius:40px;
+      font-family:'Reem Kufi',sans-serif;
+    }
+    .cover-title{
+      font-size:clamp(44px,10vw,90px);
+      font-weight:900;
+      color:#fff;
+      line-height:1.15;
+      text-align:center;
+      font-family:'Amiri',serif;
+    }
+    .cover-title .primary{color:#52a8d4;}
+    .cover-title .gold{color:var(--gold);}
+    .cover-title .teal{color:#52d4c0;}
+    .cover-title .small{
+      font-size:clamp(15px,3vw,24px);
+      font-weight:400;
+      color:rgba(255,255,255,0.55);
+      display:block;
+      letter-spacing:2px;
+      margin-top:14px;
+      font-family:'Noto Naskh Arabic',serif;
+    }
+    .central-image-container{
+      display:flex;justify-content:center;align-items:center;
+      margin-bottom:20px;position:relative;z-index:2;
+    }
+    .central-rotating-img{
+      width:130px;height:130px;
+      border-radius:50%;
+      border:4px solid rgba(212,168,69,0.7);
+      box-shadow:0 0 30px rgba(212,168,69,0.4),0 0 60px rgba(26,74,122,0.3);
+      object-fit:cover;
+      animation:rotateCenter 14s linear infinite;
+    }
+    @keyframes rotateCenter{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+
+    /* ===== TOP BAR ===== */
+    .top-bar{
+      display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+      background:var(--glass-bg);backdrop-filter:blur(14px);
+      padding:12px 24px;border-bottom:1px solid var(--soft-border);
+      position:sticky;top:0;z-index:50;
+    }
+    .search-wrapper{display:flex;gap:8px;flex:2 1 260px;}
+    #searchInput{
+      flex:1;padding:10px 18px;border:2px solid var(--soft-border);border-radius:60px;
+      font-family:'Cairo',sans-serif;font-size:15px;background:var(--paper);color:var(--ink);
+    }
+    #searchInput:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(26,74,122,0.2);}
+    #searchBtn{
+      background:var(--primary);color:white;border:none;border-radius:60px;padding:0 22px;
+      font-weight:700;font-size:15px;cursor:pointer;transition:0.2s;
+    }
+    #searchBtn:hover{background:var(--primary-light);transform:scale(0.97);}
+    .dark-toggle{
+      background:var(--primary-light);color:white;border:none;border-radius:60px;padding:8px 18px;
+      font-weight:700;font-size:14px;cursor:pointer;display:flex;align-items:center;gap:8px;
+      margin-right:10px;transition:0.2s;
+    }
+    .dark-toggle:hover{background:var(--primary);transform:scale(0.97);}
+    .search-results{
+      max-height:240px;overflow-y:auto;background:var(--paper);border-radius:20px;margin-top:8px;
+      padding:8px;box-shadow:0 15px 30px -10px rgba(0,0,0,0.12);list-style:none;display:none;
+      position:absolute;width:100%;z-index:60;
+    }
+    .search-results li{padding:10px 16px;border-radius:40px;cursor:pointer;}
+    .search-results li:hover{background:var(--primary-light);color:white;}
+
+    /* ===== PROGRESS ===== */
+    .progress-container{width:100%;height:4px;background:var(--soft-border);}
+    .progress-bar{
+      height:4px;
+      background:linear-gradient(90deg,var(--primary),var(--gold),var(--teal));
+      width:0%;transition:width 0.1s;
+    }
+
+    /* ===== TOC ===== */
+    .toc-wrap{background:var(--dark-bg);padding:30px 20px;}
+    .toc-title{
+      color:var(--gold);font-weight:700;letter-spacing:4px;margin-bottom:20px;
+      font-size:18px;text-align:center;font-family:'Reem Kufi',sans-serif;
+    }
+    .cards-gallery{
+      display:flex;flex-wrap:wrap;gap:14px 20px;list-style:none;
+      max-width:1100px;margin:0 auto;justify-content:center;
+    }
+    .cards-gallery a{
+      color:#c8d8f0;text-decoration:none;font-size:15px;font-weight:600;padding:10px 20px;
+      border-radius:60px;background:rgba(255,255,255,0.04);border:1.5px solid transparent;
+      display:inline-flex;align-items:center;gap:8px;backdrop-filter:blur(4px);
+      position:relative;overflow:hidden;transition:all 0.3s;
+    }
+    .cards-gallery a::before{
+      content:'';position:absolute;top:-2px;left:-2px;right:-2px;bottom:-2px;
+      background:linear-gradient(45deg,var(--primary),var(--gold),var(--teal),var(--primary));
+      background-size:300% 300%;border-radius:60px;z-index:-1;opacity:0;transition:opacity 0.3s;
+      animation:neonMove 3s linear infinite;
+    }
+    .cards-gallery a:hover::before{opacity:1;}
+    .cards-gallery a:hover{color:white;transform:translateY(-3px) scale(1.02);box-shadow:0 10px 20px -5px rgba(0,0,0,0.4);}
+    @keyframes neonMove{0%{background-position:0% 0%;}50%{background-position:100% 100%;}100%{background-position:0% 0%;}}
+
+    /* ===== CONTAINER ===== */
+    .container{max-width:1000px;margin:0 auto;padding:0 24px;}
+    .chapter{padding:70px 0 40px;border-bottom:1px solid var(--soft-border);}
+
+    .chapter-header{display:flex;align-items:center;gap:15px;margin-bottom:28px;}
+    .chapter-icon{
+      font-size:44px;background:var(--glass-bg);width:76px;height:76px;border-radius:28px;
+      display:flex;align-items:center;justify-content:center;backdrop-filter:blur(8px);
+      border:1px solid var(--soft-border);transition:all 0.4s;animation:softPulse 3.5s infinite;
+      position:relative;
+    }
+    .chapter-icon::before{
+      content:'';position:absolute;top:-3px;left:-3px;right:-3px;bottom:-3px;
+      background:linear-gradient(45deg,var(--primary),var(--gold),var(--teal));
+      background-size:200% 200%;border-radius:31px;z-index:-1;opacity:0;transition:opacity 0.3s;
+      animation:neonMove 3s linear infinite;
+    }
+    .chapter-icon:hover::before{opacity:1;}
+    .chapter-icon:hover{transform:rotate(5deg) scale(1.1);border-color:transparent;}
+    @keyframes softPulse{0%,100%{box-shadow:0 0 0 0 rgba(26,74,122,0.25);}50%{box-shadow:0 0 0 12px rgba(26,74,122,0);}}
+    .chapter-title{
+      font-size:clamp(24px,5vw,36px);
+      font-weight:800;
+      font-family:'Amiri',serif;
+    }
+
+    /* ===== CARDS ===== */
+    .bio-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0;}
+    .bio-card{
+      background:var(--paper);color:var(--ink);border-radius:28px;padding:22px;
+      border:1px solid var(--soft-border);backdrop-filter:blur(8px);position:relative;
+      transition:transform 0.3s,box-shadow 0.3s;
+    }
+    .bio-card:hover{transform:translateY(-5px);box-shadow:0 20px 28px -10px rgba(0,0,0,0.15);}
+    .bio-card::before{
+      content:'';position:absolute;top:-3px;left:-3px;right:-3px;bottom:-3px;
+      background:linear-gradient(45deg,var(--primary),var(--gold),var(--teal),var(--primary));
+      background-size:300% 300%;border-radius:31px;z-index:-1;opacity:0;transition:opacity 0.4s;
+      animation:neonMove 3s linear infinite;
+    }
+    .bio-card:hover::before{opacity:1;}
+    .bio-card h4{margin-bottom:10px;color:var(--primary);}
+    .bio-card ul{padding-right:18px;}
+    .bio-card li{margin-bottom:4px;}
+
+    .pullquote{
+      border-right:7px solid var(--primary);padding:16px 28px;margin:30px 0;
+      background:rgba(26,74,122,0.07);border-radius:0 60px 60px 0;
+      font-weight:600;font-size:17px;
+    }
+    .table-main{
+      width:100%;border-collapse:collapse;margin:28px 0;
+      background:var(--paper);border-radius:20px;overflow:hidden;
+    }
+    .table-main th{background:var(--primary);color:white;padding:14px 16px;text-align:right;}
+    .table-main td{padding:12px 16px;border-bottom:1px solid var(--soft-border);}
+    .table-main tr:last-child td{border-bottom:none;}
+    .table-main tr:hover td{background:rgba(26,74,122,0.05);}
+
+    /* ===== QUIZ ===== */
+    .quiz-section{
+      background:var(--paper);border-radius:36px;padding:26px 28px;margin:36px 0;
+      border:1px solid var(--soft-border);box-shadow:0 12px 24px -8px rgba(0,0,0,0.06);
+    }
+    .quiz-question{font-weight:700;margin:18px 0 10px;font-family:'Noto Naskh Arabic',serif;font-size:16px;}
+    .quiz-options label{
+      display:flex;align-items:center;gap:12px;padding:10px 16px;
+      background:var(--bg-light);border-radius:60px;margin-bottom:7px;cursor:pointer;
+      transition:0.2s;border:1px solid var(--soft-border);
+    }
+    .quiz-options label:hover{background:var(--primary-light);color:white;transform:translateX(-5px);}
+    .quiz-feedback{margin-top:14px;font-weight:700;color:var(--primary);font-size:17px;}
+
+    .ztona-box{
+      background:linear-gradient(135deg,rgba(212,168,69,0.08),rgba(26,122,110,0.08));
+      padding:22px 28px;border-radius:36px;margin:28px 0;
+      border-right:6px solid var(--gold);position:relative;line-height:2.1;
+    }
+    .ztona-box::before{
+      content:'';position:absolute;top:-3px;left:-3px;right:-3px;bottom:-3px;
+      background:linear-gradient(45deg,var(--primary),var(--gold),var(--teal));
+      background-size:200% 200%;border-radius:39px;z-index:-1;opacity:0.4;
+      animation:neonMove 3s linear infinite;
+    }
+
+    .timeline-item{
+      position:relative;padding-right:30px;padding-bottom:24px;border-right:3px solid var(--primary);
+    }
+    .timeline-item::before{
+      content:'';position:absolute;right:-10px;top:5px;
+      width:18px;height:18px;border-radius:50%;
+      background:var(--gold);border:3px solid var(--primary);
+    }
+    .timeline-year{
+      font-family:'Reem Kufi',sans-serif;font-weight:700;font-size:18px;
+      color:var(--primary);margin-bottom:6px;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer-main{background:#080e18;border-top:3px solid var(--gold);padding:48px 24px 28px;margin-top:40px;}
+    .footer-inner{max-width:900px;margin:0 auto;text-align:center;}
+    .footer-brand-name{
+      font-family:'Reem Kufi',sans-serif;font-size:38px;font-weight:700;letter-spacing:5px;
+      background:linear-gradient(90deg,#52a8d4,var(--gold),#52d4c0,#52a8d4);background-size:300% auto;
+      -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+      animation:brandShine 4s linear infinite;display:inline-block;
+    }
+    .footer-tagline{color:#8899bb;margin-bottom:18px;font-family:'Noto Naskh Arabic',serif;}
+    .footer-divider{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:24px 0;}
+    .footer-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+    .footer-btn{
+      background:#111c2e;color:white;padding:11px 26px;border-radius:60px;text-decoration:none;
+      font-weight:700;display:inline-flex;align-items:center;gap:9px;transition:0.3s;
+      border:1px solid transparent;font-family:'Cairo',sans-serif;
+    }
+    .footer-btn:hover{background:var(--primary);transform:translateY(-3px) scale(1.02);border-color:var(--gold);}
+    .footer-copy{color:#6677aa;margin-top:28px;font-size:13px;}
+
+    /* ===== DECORATIVE HEADING ===== */
+    .decorative-h3{
+      font-family:'Amiri',serif;
+      font-size:clamp(20px,4vw,30px);
+      font-weight:700;
+      color:var(--primary);
+      margin:32px 0 16px;
+      position:relative;
+      padding-bottom:10px;
+    }
+    .decorative-h3::after{
+      content:'';
+      position:absolute;
+      bottom:0;right:0;
+      width:60px;height:3px;
+      background:linear-gradient(90deg,var(--gold),var(--primary));
+      border-radius:4px;
+    }
+    .decorative-h4{
+      font-family:'Noto Naskh Arabic',serif;
+      font-size:clamp(16px,3vw,20px);
+      font-weight:700;
+      color:var(--accent);
+      margin:22px 0 12px;
+    }
+    
+    /* ===== CHAPTER NUMBER BADGE ===== */
+    .chapter-num{
+      display:inline-block;
+      background:linear-gradient(135deg,var(--primary),var(--primary-light));
+      color:white;
+      font-family:'Reem Kufi',sans-serif;
+      font-size:14px;
+      font-weight:700;
+      padding:4px 14px;
+      border-radius:30px;
+      margin-left:10px;
+      vertical-align:middle;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media(max-width:640px){
+      .bio-grid{grid-template-columns:1fr;}
+      .chapter-title{font-size:22px;}
+      .cover-title{font-size:clamp(38px,11vw,64px);}
+      .quiz-section{padding:18px 14px;}
+      .ztona-box{padding:16px 18px;}
+      .top-bar{padding:10px 12px;}
+      .dark-toggle{padding:8px 12px;font-size:12px;}
+      .custom-header{padding:14px 14px;}
+      .rotating-img{width:60px;height:60px;}
+      .table-main{font-size:13px;}
+      .table-main th,.table-main td{padding:9px 10px;}
+      .cards-gallery a{font-size:13px;padding:8px 14px;}
+    }
+    @media(max-width:480px){
+      .chapter-header{flex-direction:column;align-items:flex-start;}
+      .chapter-icon{width:56px;height:56px;font-size:28px;}
+    }
+  </style>
+</head>
+<body>
+
+<!-- CUSTOM HEADER -->
+<div class="custom-header">
+  <div class="image-group">
+    <img src="https://files.catbox.moe/ishu2f.jpg" class="rotating-img" alt="علم مصر">
+    <span class="animated-text" style="font-size:12px;">𝑰 𝒂𝒎 『 ÄḶ.ḊЁḶṚ 』</span>
+  </div>
+  <div style="text-align:center;">
+    <h2 class="animated-text" style="font-family:'Reem Kufi',sans-serif;font-size:clamp(14px,4vw,22px);">
+      『 ÄḶ.ḊЁḶṚ 』<br>&<br>『 Ḷ.Ö.Ṛ.Ḋ 』
+    </h2>
+  </div>
+  <div class="image-group">
+    <img src="https://files.catbox.moe/vhspzu.jpg" class="rotating-img" alt="علم مصر">
+    <span class="animated-text" style="font-size:12px;">𝑰 𝒂𝒎 『 Ḷ.Ö.Ṛ.Ḋ 』</span>
+  </div>
+</div>
+
+<!-- BRAND BAR -->
+<div class="brand-bar">
+  <div class="brand-name">تـاريـخ مـصـر الحـديـث</div>
+  <div class="brand-line"></div>
+</div>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-grid"></div>
+  <div class="central-image-container">
+    <img src="https://files.catbox.moe/qk6nzn.jpg" class="central-rotating-img" alt="شعار مصر">
+  </div>
+  <div class="cover-badge">📜 مراجعة شاملة · تاريخ · الصف الثالث الثانوي 2026</div>
+  <h1 class="cover-title">
+    <span class="primary">شَـرْحُ فُصُـوْلِ</span><br>
+    <span class="gold">مُـرَاجَـعَـةِ</span>
+    <span class="teal"> التَّـارِيـخِ</span>
+    <span class="small">من الحملة الفرنسية · إلى ثورة يونيو 2013 · كل الفصول مفصلة</span>
+  </h1>
+</div>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div style="display:flex;flex:1;align-items:center;gap:10px;flex-wrap:wrap;">
+    <div style="position:relative;flex:3;">
+      <div class="search-wrapper">
+        <input type="text" id="searchInput" placeholder="ابحث عن فصل أو حدث... (محمد علي، عرابي، ثورة 1919...)" />
+        <button id="searchBtn">🔍 بحث</button>
+      </div>
+      <ul class="search-results" id="searchResults"></ul>
+    </div>
+    <button class="dark-toggle" id="darkModeToggle">🌙 وضع ليلي</button>
+  </div>
+</div>
+
+<div class="progress-container"><div class="progress-bar" id="progressBar"></div></div>
+
+<!-- TOC -->
+<div class="toc-wrap">
+  <div class="container">
+    <div class="toc-title">📃 فهرس الفصول الدراسية</div>
+    <ul class="cards-gallery">
+      <li><a href="#f1" style="border-left:5px solid #52a8d4;">⚔️ ف1: الحملة الفرنسية على مصر والشام</a></li>
+      <li><a href="#f2" style="border-left:5px solid var(--gold);">👑 ف2: بناء الدولة الحديثة - محمد علي</a></li>
+      <li><a href="#f3" style="border-left:5px solid #52d4c0;">🏴 ف3: الثورة العرابية والاحتلال البريطاني</a></li>
+      <li><a href="#f4" style="border-left:5px solid #a83232;">🌍 ف4: مصر بعد الحرب العالمية الأولى</a></li>
+      <li><a href="#f5" style="border-left:5px solid #8a6dd4;">🗺️ ف5: التوسع الاستعماري بلاد العرب</a></li>
+      <li><a href="#f6" style="border-left:5px solid #d46852;">🔱 ف6: الاستعمار في المشرق والخليج</a></li>
+      <li><a href="#f7" style="border-left:5px solid #52d480;">✊ ف7: مصر وقضايا العالم العربي المعاصر</a></li>
+      <li><a href="#f8" style="border-left:5px solid var(--gold);">🔥 ف8: الثورة الثامن والتاسع الثامن (25 يناير & 30 يونيو)</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="container">
+
+<!-- ============================= CHAPTER 1 ============================= -->
+<section class="chapter" id="f1">
+  <div class="chapter-header">
+    <div class="chapter-icon">⚔️</div>
+    <h2 class="chapter-title" style="color:#52a8d4;">
+      الفصل الأول <span class="chapter-num">1798–1801م</span><br>
+      الحملة الفرنسية على مصر والشام
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🎯 هذا الفصل يُعدّ مدخلاً مهماً لفهم بدايات التاريخ المصري الحديث، حيث يدرس طريق بريطانيا لمستعمراتها عبر مصر، وأول لقاء مصر مع الاستعمار الأوروبي في سياق الصراع الاستعماري.
+  </div>
+
+  <div class="decorative-h3">📌 أولاً: دوافع الحملة وأهدافها</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🇬🇧 الصراع مع بريطانيا</h4>
+      <p>الدافع الأساسي هو توجيه ضربة استراتيجية للإمبراطورية البريطانية؛ سيطر عليها أنها تنطلق من الهند عبر مصر، وكانت "جوهرة التاج البريطاني". وإقامة قاعدة فرنسية في الشرق.</p>
+    </div>
+    <div class="bio-card">
+      <h4>💰 تعويض الخسائر الاستعمارية</h4>
+      <p>بعد خسارة بريطانيا لمستعمراتها في الأمريكيتين (صالح حكومة الديركتوار)، سعت فرنسا لإيجاد مستعمرة جديدة تعوضها. والهند كانت هدفاً استراتيجياً بعيداً.</p>
+    </div>
+  </div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🌟 طموح نابليون الشخصي</h4>
+      <p>رأى نابليون في الحملة فرصة لتحقيق مجده الشخصي وبناء إمبراطورية شرقية. واعتقد أن الإسكندر الأكبر سبقه، وشجعته على المضي قدماً شعبية الجارية السلطة في باريس بعد شقاء الثورة.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🔬 الأهداف العلمية والحضارية</h4>
+      <p>صحبت الحملة مجموعة كبيرة من العلماء والخبراء من مختلف المجالات. كان هدفهم دراسة مصر بـ"بعثة العلمية"، وهي مهمة واسعة عن موضوع "وصف مصر" الضخم، وما فتح أمام علم المصريات الحديث.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثانياً: أحوال مصر قبل الحملة</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📉 التدهور الاقتصادي</h4>
+      <p>ساد نظام الالتزام في الزراعة، حيث كان الملتزمون يجمعون الضرائب من الفلاحين لصالح الدولة العثمانية مع تجاهل طالة على حساب الفلاحين وإهمال البنية التحتية.</p>
+    </div>
+    <div class="bio-card">
+      <h4>⚔️ الصراعات الداخلية</h4>
+      <p>كان المماليك منقسمين على أنفسهم في صراعات مريرة على السلطة والنفوذ، وأبرزها الصراع بين إبراهيم بك ومراد بك، مما أضعف الجبهة الداخلية وجعل البلاد غير مستعدة لمواجهة غزو خارجي.</p>
+    </div>
+  </div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🗡️ ضعف الجيش المملوكي</h4>
+      <p>اعتمد الجيش المملوكي بشكل أساسي على سلاح الفرسان والأسلحة الحديث، وكان يفتقر إلى التنظيم الحديث والأسلحة المتطورة والتدريب على أساليب الحرب الأوروبية مقارنة بالجيوش الأوروبية.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🌍 النفوذ الأجنبي</h4>
+      <p>بسبب ضعف الدولة العثمانية، منحت للتجار الأوروبيين "الامتيازات الأجنبية" لتسهيل التدخل الأجنبي في الشؤون الداخلية والسيطرة على التجارة في البلاد.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 ثالثاً: مسار الحملة العسكرية</div>
+  <table class="table-main">
+    <thead>
+      <tr><th>الحدث</th><th>التاريخ</th><th>التفاصيل</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>بدء الحملة من ميناء تولون</td><td>مايو 1798</td><td>خروج الأسطول الفرنسي الضخم</td></tr>
+      <tr><td>احتلال الإسكندرية</td><td>2 يوليو 1798</td><td>وصول الحملة، مقاومة قصيرة، استسلام المدينة</td></tr>
+      <tr><td>معركة إمبابة (الأهرام)</td><td>21 يوليو 1798</td><td>هزيمة المماليك، نابليون استخدم تكتيك "المربعات"</td></tr>
+      <tr><td>معركة أبو قير البحرية</td><td>1-2 أغسطس 1798</td><td>تدمير الأسطول الفرنسي على يد نيلسون البريطاني</td></tr>
+      <tr><td>ثورات الشعب المصري</td><td>أكتوبر 1798 - 1800</td><td>مقاومة شعبية واسعة بقيادة علماء الأزهر</td></tr>
+      <tr><td>معاهدة الجلاء</td><td>سبتمبر 1801</td><td>جلاء الفرنسيين وتوقيع المعاهدة مع البريطانيين</td></tr>
+    </tbody>
+  </table>
+
+  <div class="decorative-h3">📌 رابعاً: نهاية الحملة ونتائجها</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🏳️ الفشل العسكري والانسحاب</h4>
+      <p><strong>بعد فشل حملة الشام:</strong> حاصر الفرنسيون عكا ثلاثة سنوات وفشلوا. عاد نابليون سراً إلى فرنسا تاركاً قواته. استمر الوجود الفرنسي حتى توقيع معاهدة الإنسحاب والجلاء في سبتمبر 1801.</p>
+    </div>
+    <div class="bio-card">
+      <h4>📖 الآثار الحضارية والعلمية</h4>
+      <p>كشفت الحملة الكيفية المشتركة والثقافية والعسكري لمواجهة أساليب القتال الأوروبية، وأيقظت الأزهر باب أمام علم المصريات الحديث، فتح أمام مصدر حجر رشيد. وأظهرت للمصريين القتال الأوروبي الحديث.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>⚔️ زتونة الفصل الأول (حفظ سريع):</strong><br>
+    • الدوافع: الصراع مع بريطانيا + تعويض الخسائر + طموح نابليون + أهداف علمية.<br>
+    • أحوال مصر: تدهور اقتصادي + صراعات داخلية + جيش ضعيف + نفوذ أجنبي.<br>
+    • الحملة: تولون (مايو 1798) ← الإسكندرية ← إمبابة (تكتيك المربعات) ← أبو قير البحرية (هزيمة الأسطول) ← الشام (فشل عكا).<br>
+    • نتيجة: الانسحاب 1801 + فتح باب علم المصريات + ظهور شخصية محمد علي.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الفصل الأول</h3>
+    <div id="q1"></div>
+    <button class="dark-toggle" id="chk1" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb1" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= CHAPTER 2 ============================= -->
+<section class="chapter" id="f2">
+  <div class="chapter-header">
+    <div class="chapter-icon">👑</div>
+    <h2 class="chapter-title" style="color:var(--gold);">
+      الفصل الثاني <span class="chapter-num">1805–1848م</span><br>
+      بناء الدولة الحديثة في مصر – عصر محمد علي باشا
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    👑 بعد خروج الحملة الفرنسية دخلت البلاد حالة من الفوضى والصراع. استطاع قائد ألباني شاب طموح اسمه <strong>محمد علي باشا</strong> أن يصل إلى سدة الحكم عام 1805 ليبدأ مشروعاً نهضوياً شاملاً حول مصر مستقلة.
+  </div>
+
+  <div class="decorative-h3">📌 1. ترسيخ الحكم والقضاء على المنافسين</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>⚔️ مذبحة القلعة الشهيرة (1811)</h4>
+      <p>دبّر محمد علي في عام 1811 مذبحة للمماليك الشهيرة في القلعة، دعاهم فيها وقتلهم، مما أعانه على تفريغ الفضاء السياسي والعسكري من كل منافس وأحكم سيطرته السياسية والعسكري.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🕌 إضعاف نفوذ الأزهر والمشايخ</h4>
+      <p>أدرك محمد علي أن الأزهر كان يمثل القوى التقليدية. وكان عمره مكرم دور كبير في تولية محمد علي ولكن كان له قيود أرادت تقليص نفوذه تدريجياً وعدم وجود أي قوة يمكنها منافسته على السلطة.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 2. الإصلاحات الاقتصادية والزراعية</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📋 نظام الاحتكار الزراعي</h4>
+      <p>رأى محمد علي أن الاستقلال السياسي والعسكري لا يتحقق بدون استقلال اقتصادي. لذا فعّل <strong>المالك الباشا للأراضي الزراعية</strong>، مما زاد من إيرادات الدولة التي كانت تمر بأزمات مالية. سيطرت الحكومة على المحاصيل الصناعية (مثل القطن والنيلة والكتان وقصب السكر والتبغ).</p>
+    </div>
+    <div class="bio-card">
+      <h4>🌾 تطوير الزراعة والري</h4>
+      <p>أولى محمد علي اهتماماً كبيراً بتطوير البنية التحتية الزراعية، وكان أبرز إنجازاته في تطوير الري بناء <strong>القناطر الخيرية</strong> بالقرب من رأس الدلتا الذي يتفرع إلى منطقتين النيل إلى فرعَي الإسكندرية والدمياط لإرواء الأراضي الزراعية.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 3. الإصلاحات العسكرية</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📯 التجنيد الإجباري</h4>
+      <p>واجه محمد علي صعوبات كبيرة في بناء جيشه حيث واجه المصريون في البداية عمليات النفود من التجنيد الإجباري. فرض عليهم التجنيد الإجباري، لأول مرة في تاريخ البلاد يُقاوَم الاحتكار والفلاحون صقوامة مصر وطنياً.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🎖️ الاستعانة بالخبراء الأجانب</h4>
+      <p>استقدم محمد علي من أوروبا ضباطاً وخبراء عسكريين، خاصة من فرنسا لتدريب الجيش على الأنظمة الحديثة. وكان أشهرهم <strong>الكولونيل سيف</strong> (الذي أسلم وأصبح سليمان باشا الفرنساوي). والذي مُلة هامة تأسيس مدرسة حربية في أسوان على أعلى مستوى.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 4. الإصلاحات التعليمية والثقافية</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>✈️ إرسال البعثات العلمية</h4>
+      <p>أرسل الطلاب المصريين إلى أوروبا (فرنسا) لدراسة العلوم الحديثة كالهندسة والطب والزراعة والعلوم العسكرية، على أن يعودوا لاحقاً لتولي المناصب القيادية في الدولة.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🏥 إنشاء المدارس الحديثة</h4>
+      <p>أنشأ أولى المدارس المدنية والعسكرية الحديثة في مصر مثل <strong>مدرسة الهندسة</strong> (في أبو زعبل) و<strong>مدرسة الألسن</strong> (للترجمة). وتولى رفاعة الطهطاوي توجيه الترجمة إلى التعليم المتخصص الذي تحتاجه الدولة.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 5. التوسعات الخارجية</div>
+  <table class="table-main">
+    <thead><tr><th>المنطقة</th><th>الفترة</th><th>الهدف</th></tr></thead>
+    <tbody>
+      <tr><td>الحملة على الحجاز</td><td>1811-1818</td><td>محاربة الحركة الوهابية وإعادة السيادة العثمانية للأماكن المقدسة</td></tr>
+      <tr><td>فتح السودان</td><td>1820-1821</td><td>السيطرة على مناجع الذهب وتجارة والرقيق والحصول على الجيش</td></tr>
+      <tr><td>حروب المورة والشام</td><td>1821-1840</td><td>دعم عثماني ثم التوسع الشخصي ← معاهدة لندن 1840 أجبرته على الانسحاب</td></tr>
+    </tbody>
+  </table>
+
+  <div class="ztona-box">
+    <strong>👑 زتونة الفصل الثاني (حفظ سريع):</strong><br>
+    • وصل للحكم 1805 ← مذبحة القلعة 1811 (تصفية المماليك) ← إضعاف الأزهر.<br>
+    • الاقتصاد: احتكار الزراعة + القناطر الخيرية + محاصيل صناعية.<br>
+    • الجيش: تجنيد إجباري + خبراء أجانب (سليمان باشا الفرنساوي).<br>
+    • التعليم: بعثات لأوروبا + مدرسة الهندسة + مدرسة الألسن.<br>
+    • توسعات: الحجاز + السودان + الشام (أُجبر على الانسحاب 1840).<br>
+    • لقب: "مؤسس مصر الحديثة" – حكم حتى 1848م.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الفصل الثاني</h3>
+    <div id="q2"></div>
+    <button class="dark-toggle" id="chk2" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb2" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= CHAPTER 3 ============================= -->
+<section class="chapter" id="f3">
+  <div class="chapter-header">
+    <div class="chapter-icon">🏴</div>
+    <h2 class="chapter-title" style="color:#52d4c0;">
+      الفصل الثالث <span class="chapter-num">1879–1882م</span><br>
+      الثورة العرابية والاحتلال البريطاني
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🏴 يتناول هذا الفصل مرحلة فارقة انتهت باستقلالها وتحويلها تحت الاحتلال البريطاني المباشر. يمكن تقسيمه إلى مرحلتين أساسيتين: <strong>الثورة العرابية</strong> ثم <strong>سياسة "الجلنزة"</strong>.
+  </div>
+
+  <div class="decorative-h3">📌 المرحلة الأولى: الثورة العرابية (1881-1882م)</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>💸 الخلفية والأسباب</h4>
+      <p><strong>التدخل الأجنبي والديون:</strong> كانت مصر غارقة في الديون بعد سياسات الخديوي إسماعيل (1876 فرض المراقبة الثنائية البريطانية-الفرنسية) على مالية البلاد.</p>
+      <p><strong>الأوضاع الاقتصادية والاجتماعية:</strong> عانى الشعب الباهتا الضرائب وتأثير انخفاض حكم الخديوي.</p>
+    </div>
+    <div class="bio-card">
+      <h4>✊ التفرقة العنصرية في الجيش</h4>
+      <p>احتكر الضباط من الشراكس (شركس الأصل) في الجيش والترقيات. حتى أدرك التمييز بين الضباط المصريين في الإجراءات والترقيات. قاد الثورة <strong>أحمد عرابي</strong> – أحد الضباط المصريين الأصليين.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">أحداث الثورة وتطور مطالبها</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📅 فبراير 1881 – بداية الحركة</h4>
+      <p>بدأت بحركة احتجاج داخل الجيش قادها أحمد عرابي، ضمن فيها عزل فهمي (وزير الحربية) وعرابي وعثمان بك رفقي، مطالبين بعزل الوزير ومساواة الضباط المصريين بزملائهم.</p>
+    </div>
+    <div class="bio-card">
+      <h4>📅 سبتمبر 1881 – مظاهرات عابدين</h4>
+      <p>تحولت الحركة إلى قوة شعبية تطالب الأمة الكاملة: <strong>1.</strong> تشكيل مجلس نواب. <strong>2.</strong> الانتهاء على إشراك النسق الأوروبي. <strong>3.</strong> رفع الجيش إلى 18 ألف جندي. قال الخديوي توفيق مقولته الشهيرة: "ما أنتم أحرار؟" لكنه رضخ للضغط.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 المرحلة الثانية: الاحتلال البريطاني وسياسة "الجلنزة"</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🇬🇧 أحكام السيطرة وإعادة الهيكلة</h4>
+      <p><strong>القانون الأساسي (تقرير دوفرين):</strong> فور احتلال مصر وضع اللورد البريطاني تقريرين أصبحا أساس الحكم البريطاني. ونص على على أن تنتهي الإبقاء مع الخديوي شكلياً مع (حكم غير مباشر) مع الدولة العثمانية.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🏛️ سياسة "الجلنزة"</h4>
+      <p>وهي سياسة تعيين مستشارين إنجليز في كل وزارة ليكونوا الحكام الفعليين. على رأسهم جاء اللورد <strong>كرومر كأول معتمد بريطاني</strong> في مصر (1883-1907). أصبح الحاكم الفعلي للبلاد رغم منصبه الظاهري "مندوب ندب".</p>
+    </div>
+  </div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🏛️ إلغاء مكتسبات الثورة الوطنية</h4>
+      <p><strong>إلغاء المراقبة الثنائية:</strong> لقائد فرده لائدة فرده بريطانياً بالسيطرة الانفرادية على مالية مصر ومقدراتها. <strong>إلغاء الجيش المصري الوطني:</strong> تم حل الجيش الذي قاده عرابي، وأعيد تشكيل جيش مصري صغير تحت قيادة إنجليز.</p>
+    </div>
+    <div class="bio-card">
+      <h4>📜 إلغاء مجلس النواب والمؤسسات الوطنية</h4>
+      <p>وتم استبداله بمجالس صورية لا سلطة حقيقية لها وهو ما أثبت أن ما بدأ كحركة عسكرية تحولت إلى ثورة وطنية، لكن البريطانيين قمعوا الروح الوطنية الطموحة وأخضعوها للسيطرة البريطانية الكاملة لأكثر من 70 عاماً.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>🏴 زتونة الفصل الثالث (حفظ سريع):</strong><br>
+    • الأسباب: ديون + مراقبة ثنائية + تمييز عنصري في الجيش ضد المصريين.<br>
+    • عرابي: فبراير 1881 (احتجاج الجيش) ← سبتمبر 1881 (مظاهرة عابدين) ← دستور 1882.<br>
+    • مقولة الخديوي: "ما أنتم أحرار؟" ← رضخ للضغط.<br>
+    • سبتمبر 1882: هزيمة عرابي في التل الكبير ← نفي عرابي لسرنديب.<br>
+    • سياسة الجلنزة: مستشارون إنجليز في كل وزارة + كرومر (الحاكم الفعلي).<br>
+    • إلغاء: الجيش الوطني + مجلس النواب + المراقبة الثنائية.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الفصل الثالث</h3>
+    <div id="q3"></div>
+    <button class="dark-toggle" id="chk3" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb3" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= CHAPTER 4 ============================= -->
+<section class="chapter" id="f4">
+  <div class="chapter-header">
+    <div class="chapter-icon">🌍</div>
+    <h2 class="chapter-title" style="color:#a83232;">
+      الفصل الرابع <span class="chapter-num">1914–1923م</span><br>
+      مصر بعد الحرب العالمية الأولى
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🌍 يغطي هذا الفصل فترة تحول كبرى في التاريخ المصري، حيث انتقلت البلاد من ولاية عثمانية تحت الاحتلال البريطاني غير المباشر إلى مملكة ذات استقلال شكلي، وذلك عبر ثورة شعبية عارمة وتغييرات في النظام العالمي.
+  </div>
+
+  <div class="decorative-h3">📌 1. الحرب العالمية الأولى وتداعياتها على مصر (1914-1918)</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🛡️ فرض الحماية البريطانية</h4>
+      <p>مع اندلاع الحرب العالمية الأولى واشتراك ألمانيا العثمانية (بريطانيا وفرنسا) في إعلان <strong>الحماية البريطانية على مصر</strong> في 18 ديسمبر 1914، وأعلنت بريطانيا الحماية على مصر رسمياً وخلعت الخديوي عباس حلمي الثاني ونصبت عمه حسين كامل سلطاناً على مصر.</p>
+    </div>
+    <div class="bio-card">
+      <h4>📋 فرض الأحكام العرفية</h4>
+      <p>طلبت الحماية البريطانية سيطرة كاملة على قاعدة عسكرية ولوجستية، وفرضت <strong>الأحكام العرفية</strong> التي علقت الحريات العامة، وفرضت الرقابة والصحافة، وسمحت لسلطات الاحتلال بمحاكمة المدنيين بدون محاكمة. استمر العمل بهذه الأحكام حتى بعد انتهاء الحرب.</p>
+    </div>
+  </div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>👷 تجنيد المصريين (فرقة العمال المصرية)</h4>
+      <p>من أقسى تجليات الحرب العالمية الأولى تجنيد أكثر من ثلاثة الآلاف من المصريين في فيلق العمال البريطاني للعمل في خنادق وطرق حفر الطرق وسواها في فلسطين وسيناء، في ظروف قاسية جداً.</p>
+    </div>
+    <div class="bio-card">
+      <h4>💸 التكاليف الاقتصادية</h4>
+      <p>على الرغم من أن مصر كانت بعيدة عن ميادين المعارك الحقيقية، تحملت ثقل الحرب اقتصادياً، حيث استُنزفت مواردها وثرواتها لصالح المجهود الحربي البريطاني (خاصة القطن) مما أشعل فتيل الغضب الشعبي.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 2. الحركة الوطنية وثورة 1919</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🤝 تشكيل الوفد</h4>
+      <p>مع انتهاء الحرب وإعلان مبادئ ويلسون الأربعة عشر ومنها "حق الشعوب في الاستقلال"، تزعّم <strong>سعد زغلول</strong> الحركة الوطنية وطالب بالسماح للوفد المصري بالسفر إلى مؤتمر الصلح في باريس.</p>
+    </div>
+    <div class="bio-card">
+      <h4>😡 نفي سعد زغلول وانفجار الثورة</h4>
+      <p>في مارس 1919 رفض المندوب السامي البريطاني طلب الوفد ونفاه إلى جزيرة مالطة. فجّر هذا الحدث <strong>ثورة 1919</strong> التي شارك فيها المصريون من كل الطوائف (مسلمون ومسيحيون) وكل شرائح المجتمع.</p>
+    </div>
+  </div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>⚡ نتائج الثورة</h4>
+      <p>اضطرت بريطانيا أمام حدة الثورة وتداعياتها أن تعترف بفشل المواجهة. لكن مؤتمر الصلح قرر أن الشعوب الأصغر تحتاج لوصاية، فشلت مفاوضات الوفد. أرسلت بريطانيا لجنة <strong>ملنر</strong> في 1919 لتقصي الأوضاع.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🚧 تصريح 28 فبراير 1922</h4>
+      <p>أمام استمرار الاضطرابات وعدم الاستقرار، أصدرت بريطانيا تصريحاً واحداً في فبراير 1922 إعلاناً شكلياً: <strong>"مصر دولة مستقلة ذات سيادة"</strong> وأصبح <strong>الملك المصرية</strong> وأصبح فؤاد الأول ملكاً. لكن بريطانيا احتفظت بأربعة تحفظات ضربت الاستقلال الحقيقي.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 3. تصريح فبراير 1922 والتحفظات الأربعة</div>
+  <table class="table-main">
+    <thead><tr><th>#</th><th>التحفظ</th><th>المعنى</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>تأمين المواصلات الإمبراطورية البريطانية في مصر</td><td>قناة السويس تبقى تحت السيطرة البريطانية</td></tr>
+      <tr><td>2</td><td>الدفاع عن مصر ضد أي عدو أجنبي أو تدخل مباشر</td><td>وجود جيش بريطاني دائم في مصر</td></tr>
+      <tr><td>3</td><td>المرور لمواطنين الأجانب والأقليات والمصالح الأجنبية في مصر</td><td>مبرر للتدخل المستمر في الشؤون الداخلية</td></tr>
+      <tr><td>4</td><td>إبقاء الوضع في السودان على ما هو عليه</td><td>استمرار السيطرة البريطانية على السودان</td></tr>
+    </tbody>
+  </table>
+
+  <div class="decorative-h3">📌 4. دستور 1923</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📜 بداية الحياة النيابية</h4>
+      <p>في 19 أبريل 1923 صدر أول دستور حديث في تاريخ مصر، وأنشأ برلماناً من مجلسين (الشيوخ والنواب).</p>
+    </div>
+    <div class="bio-card">
+      <h4>⚠️ عيوب الدستور</h4>
+      <p>أن الدستور يتضمن مواد خطيرة تمس الاستقلال الحقيقي: منح الملك صلاحيات واسعة جداً دون قيد أو شرط، وتعيين الوزارة وحلها، مما جعله متذبذراً بين القصر والبرلمان وأدى إلى صراع دستوري.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>🌍 زتونة الفصل الرابع (حفظ سريع):</strong><br>
+    • 1914: إعلان الحماية + الأحكام العرفية + تجنيد قسري للمصريين.<br>
+    • 1919: نفي سعد زغلول ← ثورة 1919 (مسلمون + أقباط + رجال + نساء).<br>
+    • 1919-1922: مفاوضات فاشلة + لجنة ملنر.<br>
+    • 28 فبراير 1922: تصريح الاستقلال الشكلي + التحفظات الأربعة.<br>
+    • 1923: أول دستور حديث → حياة نيابية (شيوخ + نواب) → لكن صلاحيات ملكية مفرطة.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الفصل الرابع</h3>
+    <div id="q4"></div>
+    <button class="dark-toggle" id="chk4" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb4" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= CHAPTER 5 ============================= -->
+<section class="chapter" id="f5">
+  <div class="chapter-header">
+    <div class="chapter-icon">🗺️</div>
+    <h2 class="chapter-title" style="color:#8a6dd4;">
+      الفصل الخامس <span class="chapter-num">القرن التاسع عشر</span><br>
+      التوسع الاستعماري في البلاد العربية
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🗺️ يتناول هذا الفصل كيف تحولت أجزاء واسعة من الوطن العربي، خاصة في شمال أفريقيا، إلى مستعمرات أوروبية، ويركز على الدور الفرنسي في هذه العملية.
+  </div>
+
+  <div class="decorative-h3">📌 1. غزو الجزائر – الشرارة الأولى (1830)</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📋 الذريعة والهدف</h4>
+      <p>كانت نقطة البداية في الجزائر عام 1830. استخدمت فرنسا ذريعة دبلوماسية بلقاء "إهانة القنصل الفرنسي من قِبل الداي" (إهانة القنصل الفرنسي من قِبل الداي حسين). الهدف الحقيقي كان أعمق: استعادة هيبتها الدولية والداخلية.</p>
+    </div>
+    <div class="bio-card">
+      <h4>⚔️ سقوط الجزائر والاستيطان</h4>
+      <p>رغم المقاومة الجزائرية بقيادة الأمير عبد القادر التي استمرت سنوات طويلة، سقطت الجزائر أمام فرنسا وحوّلتها إلى <strong>مستعمرة استيطانية</strong>، ما ميز تجربتها الاستعمارية عن باقيها بإرسال مستوطنين أوروبيين.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 2. التوسع في المغرب العربي: احتلال تونس والمغرب</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🇹🇳 تونس (1881)</h4>
+      <p>مع تزايد الديون التونسية وتنافس القوى الأوروبية خاصة إيطاليا وفرنسا على الحدود الجزائرية على لاجتياح تونس، استغل فرنسا غارات رجال القبائل على الحدود الجزائرية ذريعة لاجتياح تونس. وتم إجبار الباي على توقيع <strong>معاهدة باردو</strong> التي فرضت الحماية الفرنسية على تونس.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🇲🇦 المغرب (1912)</h4>
+      <p>كان المغرب آخر دولة في شمال أفريقيا تسقط في شباك الاستعمار الأوروبي. تأخر احتلاله بسبب التنافس الشديد بين القوى (فرنسا وإسبانيا وبريطانيا وألمانيا). أهمها <strong>اتفاق الوديّ الدويّ (Entente Cordiale)</strong> بين فرنسا وبريطانيا عام 1904 التي أعطى فرنسا "حرية التصرف" في المغرب.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 3. أساليب السيطرة ومشاريع التقسيم: اتفاقية سايكس-بيكو</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🛡️ نظام الحماية</h4>
+      <p>اتبعت فرنسا أسلوب "الحماية" في تونس والمغرب، وهو نظام حكم غير مباشر يُبقي على المؤسسات والسلطات المحلية شكلياً، بينما كانت قوة الاستعمار الفعلية هي التي تحكم في الواقع بيد المفوض العام الفرنسي.</p>
+    </div>
+    <div class="bio-card">
+      <h4>📋 اتفاقية سايكس-بيكو (1916)</h4>
+      <p>تشير الاتفاقية أيضاً إلى الترتيبات الاستعمارية في المشرق العربي. خلال الحرب العالمية الأولى وبينما كانت القوى الأوروبية تدعم "الثورة العربية الكبرى" ضد العثمانيين، كانت بريطانيا وفرنسا تتخططان سراً لتقسيم المنطقة.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 4. دوافع التوسع الاستعماري</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>💰 الاقتصادية والسياسية</h4>
+      <p><strong>الاقتصادية:</strong> السعي وراء المواد الخام والأسواق الجديدة والأساليب الجديدة للتصدير والاستثمار وبناء البنية التحتية لخدمة المصالح الأوروبية (مثل البحر المتوسط).<br>
+      <strong>السياسية والاستراتيجية:</strong> السيطرة والتنافس على القوى الكبرى. واعتبار المستعمرات رمزاً للقوة والهيبة الدولية.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🌍 الثقافية والحضارية</h4>
+      <p><strong>الثقافية والحضارية:</strong> تبرير الاستعمار تحت شعار "الرسالة الحضارية" ونشر القيم الأوروبية. وهو ما كان ستاراً لما كان سياسياً واقتصادياً. وهذه الأيديولوجية أثرت على مؤسسات الدولة السياسية والاقتصادية.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>🗺️ زتونة الفصل الخامس (حفظ سريع):</strong><br>
+    • الجزائر 1830: أول دولة + ذريعة القنصل + استيطان فرنسي + مقاومة عبد القادر.<br>
+    • تونس 1881: معاهدة باردو + حماية فرنسية شكلية.<br>
+    • المغرب 1912: آخر دولة تسقط + اتفاق الوديّ الدويّ (فرنسا-بريطانيا 1904).<br>
+    • سايكس-بيكو 1916: تقسيم سري للمشرق + فرنسا (سوريا+لبنان) + بريطانيا (العراق+فلسطين).<br>
+    • الدوافع: اقتصادية + سياسية + استراتيجية + "رسالة حضارية" ذريعة.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الفصل الخامس</h3>
+    <div id="q5"></div>
+    <button class="dark-toggle" id="chk5" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb5" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= CHAPTER 6 ============================= -->
+<section class="chapter" id="f6">
+  <div class="chapter-header">
+    <div class="chapter-icon">🔱</div>
+    <h2 class="chapter-title" style="color:#d46852;">
+      الفصل السادس<br>
+      الاستعمار في المشرق العربي والخليج العربي
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🔱 يتناول هذا الفصل امتداد النفوذ الأوروبي (وخاصة البريطاني) إلى مناطق المشرق الأوسط والخليج العربي، وذلك في أعقاب انهيار الإمبراطورية العثمانية وبالإضافة إلى الأوضاع في سلطنة عمان.
+  </div>
+
+  <div class="decorative-h3">📌 1. نظام الانتداب: غطاء قانوني للاستعمار</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📋 أساس النظام</h4>
+      <p>بعد هزيمة الدول العثمانية في الحرب العالمية الأولى (1914-1918)، اجتمعت الدول المنتصرة (بريطانيا وفرنسا) في <strong>مؤتمر سان ريمو</strong> 1920 لتقسيم الأراضي العثمانية السابقة.</p>
+    </div>
+    <div class="bio-card">
+      <h4>⚖️ تطبيق النظام</h4>
+      <p><strong>الانتداب البريطاني:</strong> على العراق وفلسطين (التي كانت تشمل الأردن انذاك). تمكنت بريطانيا من تأمين طريقها إلى الهند عبر المنطقة. <strong>الانتداب الفرنسي:</strong> على سوريا ولبنان. واجهت مقاومة شرسة للجيوش الفرنسية الزاحفة.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 2. السيطرة البريطانية على جنوب اليمن (احتلال عدن)</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>⚓ احتلال عدن 1839</h4>
+      <p>شكّل احتلال عدن عام 1839 نقطة ارتكاز حيوية في الاستراتيجية البريطانية للسيطرة على الطريق البحري إلى الهند. استخدمت بريطانيا حادثة جنوب البريطانية قرب ساحل قضاء "داريا دولت" قرب ساحل عدن وقواتها كذريعة كذريعة للتدخل العسكري.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🎯 الهدف الاستراتيجي</h4>
+      <p>لم يكن الهدف مجرد ميناء واحد، بل <strong>بداية نقطة للتوسع والنفوذ البريطاني في جنوب اليمن والبحر الأحمر</strong> لتأكيد النفوذ البريطاني في جنوب اليمن والبحر الأحمر، وامتد النفوذ البريطاني ليشمل مناطق شاسعة ومتوارثة من الأراضي.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 3. الاستعمار في الخليج العربي وعُمان</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🤝 مكافحة تجارة الرقيق والقرصنة ذرائع كاذبة</h4>
+      <p>تذرّعت بريطانيا بشؤون في الخليج بالتدخل المزعوم بمكافحة تجارة الرقيق (التي تتم في مياه المنطقة) والقرصنة. عقدت بريطانيا سلسلة من المعاهدات والاتفاقيات مع شيوخ الخليج العربي، أهمها <strong>اتفاقيات الهدنة الدائمة</strong>، وهو ما طوّع الشيخان المحليين لصالح الاستراتيجية البريطانية.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🏰 الحالة العُمانية</h4>
+      <p>يمثل تاريخ سلطنة عُمان نموذجاً مهماً للنفوذ البريطاني في المنطقة. في عام 1861 انقسمت ممتلكات السلطان سعيد بن سلطان، وبضغط بريطاني تم تقسيم السلطة. وبعد وفاة السلطان وتنافس أبنائه لم يتطلع أي منهما لاستقلال حقيقي من بريطانيا.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">📌 4. دوافع التوسع في المشرق والخليج</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🛣️ الاستراتيجية: طريق المواصلات إلى الهند</h4>
+      <p>أهم دافع: <strong>تأمين المواصلات إلى الهند</strong> "جوهرة التاج البريطاني"، عبر السيطرة على البحر الأحمر وعُمان والخليج وتضاريس الرافدين وبلاد الشام.</p>
+    </div>
+    <div class="bio-card">
+      <h4>💎 السيطرة على الموارد والثروات</h4>
+      <p>تدرّعت بريطانيا بمصالحها التجارية الحيوية في المنطقة، الحفاظ على المصالح التجارية ومحاولة إيجاد أسواق جديدة وأصول للإنتاج وتحقيق الإمدادات وتقليص التنافس الدولي بمبادئ مقيّدة لمنافسيها.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>🔱 زتونة الفصل السادس (حفظ سريع):</strong><br>
+    • نظام الانتداب: سان ريمو 1920 + بريطانيا (عراق+فلسطين) + فرنسا (سوريا+لبنان).<br>
+    • عدن 1839: أول احتلال في الخليج + البحر الأحمر + طريق الهند.<br>
+    • الخليج: اتفاقيات الهدنة الدائمة + ذريعة مكافحة القرصنة والرقيق.<br>
+    • عُمان: انقسام 1861 + ضغط بريطاني + 128 عاماً حتى الاستقلال 1967.<br>
+    • الدوافع: طريق الهند + موارد المنطقة + التنافس الدولي.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الفصل السادس</h3>
+    <div id="q6"></div>
+    <button class="dark-toggle" id="chk6" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb6" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= CHAPTER 7 ============================= -->
+<section class="chapter" id="f7">
+  <div class="chapter-header">
+    <div class="chapter-icon">✊</div>
+    <h2 class="chapter-title" style="color:#52d480;">
+      الفصل السابع<br>
+      مصر وقضايا العالم العربي المعاصر
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    ✊ يتناول هذا الفصل ما لا يزال تتوير في واقعنا الراهن من القضايا. يبحث في أبرز إنجازات مصر والعالم العربي بعد الاستقلال وما صاحبها من تحديات كبرى جرّت الاهتمام العالمي.
+  </div>
+
+  <div class="decorative-h3">أولاً: القضية الفلسطينية واللجنة العربية العليا</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🏛️ اللجنة العربية العليا للفلسطينيين</h4>
+      <p>أسست اللجنة العربية العليا في 25 أبريل 1936. يتضمن اثنين من الأعضاء الأمين: الحاج أمين الحسيني (رئيساً) وعبد الخالق الحسيني من ذوي الشأن، وأحمد حلمي وعلى بالطيف والتقليد وراف بالصادق.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🎯 دورها ومهامها</h4>
+      <p>بعد انتهاء أعمال اللجنة بعد عام 1936 بدأت بدراسة أسباب الانتداب البريطاني وتزايد الهجرة الصهيونية إلى فلسطين. وقد أوصت في أكتوبر 1937 بنقل اللجنة بعيداً عن سيطرة الانتداب البريطاني حتى عام 1948 حيث أُحيل محلها جسم جديد.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">ثانياً: ثورة 23 يوليو 1952 وإنجازاتها</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📋 خلفية الثورة وأسبابها</h4>
+      <p>قامت ثورة 23 يوليو 1952 بقيادة هيئة الضباط الأحرار بزعامة <strong>جمال عبد الناصر</strong> – تجلت فيها أسباب متعددة أدّت لها. الاستعمار البريطاني المستمر رغم ادعاءات الاستقلال، والإهزيمة المذلة في حرب 1948 بعد سنوات، والفساد وإخفاقات النظام الملكي.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🇬🇧 أبرز إنجازات الثورة</h4>
+      <ul>
+        <li>إقامة الجمهورية وإعلان نهاية الملكية 1953.</li>
+        <li>جلاء القوات البريطانية 1954، نهاية 72 عاماً من الاحتلال.</li>
+        <li><strong>تأميم هذا قناة السويس 1956</strong> الذي فجّر الأزمة الدولية الكبرى.</li>
+        <li>تأميم القطاعات والشركات الكبرى لتحقيق العدالة الاجتماعية.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🏗️ الإصلاح الزراعي والاجتماعي</h4>
+      <p><strong>الإصلاح الزراعي:</strong> توزيع الأراضي على الفلاحين من الملاك الكبار. وكان أكبر تحول اجتماعي مصري في التاريخ الحديث وقضى على طبقة كانت تسيطر على ما يزيد عن الثلث من الأراضي (200 فدان). <strong>التصنيع الصناعي:</strong> بناء السد العالي والصناعات الثقيلة وتوليد الكهرباء.</p>
+    </div>
+    <div class="bio-card">
+      <h4>📚 الإنجازات التعليمية والثقافية</h4>
+      <p>مجانية التعليم بجميع مراحله، توسيع الجامعات والبحث العلمي. بعد الثورة أصبحت القاهرة مركزاً لمباحث الحرية العربية وأصبحت مصر قلب النضال ضد الاستعمار في أفريقيا.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">ثالثاً: دور مصر القومي والعربي</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🌍 دعم ثورة الجزائر (1954-1962)</h4>
+      <p>دعمت مصر ثورة الجزائر بعد جلاء الفرنسيين منها عام 1954 عسكرياً وسياسياً ودبلوماسياً. وتجلت حركات التضامن العربي في تلك الفترة من سياسة ناصر.</p>
+    </div>
+    <div class="bio-card">
+      <h4>🔗 الوحدة مع سوريا (1958-1961)</h4>
+      <p>أصبحت مصر وسوريا الجمهورية العربية المتحدة تحت قيادة ناصر في فبراير 1958، في نموذج وحدوي واسع. انفصلت سوريا في 1961، لكنها ظلت مصر باسم الجمهورية العربية المتحدة.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>✊ زتونة الفصل السابع (حفظ سريع):</strong><br>
+    • اللجنة العرب العليا 1936: الحاج أمين الحسيني + تمثيل فلسطيني + لحين 1948.<br>
+    • 23 يوليو 1952: ثورة الضباط الأحرار + جمال عبد الناصر.<br>
+    • إنجازات: جلاء 1954 + تأميم السويس 1956 + إصلاح زراعي + مجانية التعليم.<br>
+    • دور عربي: دعم الجزائر + الوحدة مع سوريا 1958-1961.<br>
+    • مصر = محور الحركة العروبية والقومية العربية.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الفصل السابع</h3>
+    <div id="q7"></div>
+    <button class="dark-toggle" id="chk7" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb7" class="quiz-feedback"></div>
+  </div>
+</section>
+
+<!-- ============================= CHAPTER 8 ============================= -->
+<section class="chapter" id="f8">
+  <div class="chapter-header">
+    <div class="chapter-icon">🔥</div>
+    <h2 class="chapter-title" style="color:var(--gold);">
+      الفصل الثامن والتاسع<br>
+      ثورتا 25 يناير 2011 و30 يونيو 2013
+    </h2>
+  </div>
+
+  <div class="pullquote">
+    🔥 يروي هذا الفصل مراحل تاريخية مثيرة ودراما سياسية نادرة الحدوث في التاريخ الحديث خلال سنوات 2011 و2013، ويبيّن ملامحها الأساسية الدوافع والإجراءات والنتائج التي امتدت تداعياتها حتى اليوم.
+  </div>
+
+  <div class="decorative-h3">أولاً: ثورة 25 يناير 2011 – ثورة "الغضب"</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🔥 1. أسباق الأوفق والمحفز الرئيسي</h4>
+      <p>انطلقت ثورات الربيع العربي بإزاحة الرئيس التونسي ابن علي في يناير 2011 مشيرة إلى أيام المتظاهرين بين 11 و18 يناير، وتسارع الأحداث في مصر وأثر ذلك على الحشود المتظاهرة.</p>
+    </div>
+    <div class="bio-card">
+      <h4>📅 2. الأسباب والدوافع الرئيسية</h4>
+      <p>لم تكن الثورة من فراغ، بل جاءت استمراراً لاحتقانات متراكمة منذ سنوات:<br>
+      <strong>احتقانات الشارع الموجودة:</strong> القمع الأمني المتواصل لعشرات السنوات لأحزاب المعارضة والناشطين والناس البسطاء، والفساد الشامل في أجهزة الحكومة وحزب الحاكم.</p>
+    </div>
+  </div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📅 مجريات ثورة يناير 2011</h4>
+      <p><strong>25 يناير 2011:</strong> بدأت المظاهرات في ميدان التحرير وعدة مدن، مطالبة بعزل المبارك وإسقاط النظام الحاكم.<br>
+      <strong>28 يناير (يوم الغضب):</strong> في 18 يناير 2011 نحو 18 ألف جندي. قال الخديوي له الثورة: "أنتم أحرار؟" لكنه رضخ.<br>
+      <strong>الفصل 11 فبراير 2011:</strong> في وقت 18 يناير 2011 نحو 18 ألف جندي أعلن تنحي الرئيس مبارك بعد 30 عاماً من الحكم.</p>
+    </div>
+    <div class="bio-card">
+      <h4>📊 نتائج الثورة ومساراتها</h4>
+      <ul>
+        <li>تنحّي مبارك وتسليم السلطة للمجلس العسكري (SCAF).</li>
+        <li>حل مجلس الشعب والسياسة السابقة لمقدراتها.</li>
+        <li>إجراء انتخابات برلمانية 2011 ورئاسية 2012.</li>
+        <li>انتخابات الرياسة: فوز <strong>محمد مرسي</strong> بدعم الإخوان المسلمين.</li>
+        <li>إجراء انتخابات برلمانية 2012 وصعود الإسلاميين والسلفيين.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="decorative-h3">ثانياً: الرومانسية والثورة – مرحلة محمد مرسي والاستقطاب الحاد</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🕌 انتخابات 2012 والحكم الإسلامي</h4>
+      <p>في أبريل-مارس 2012 صعد <strong>محمد مرسي</strong> إلى سدة الرئاسة وهو من جماعة الإخوان المسلمين بنسبة 53.7% وبذلك وصل الإسلاميون إلى السلطة لأول مرة بصورة ديمقراطية في مصر.</p>
+    </div>
+    <div class="bio-card">
+      <h4>⚡ أزمة الحكم والتدهور الاقتصادي</h4>
+      <p>في ديسمبر 2012 استصدر مرسي قرارات مثيرة للجدل وأصدر إعلاناً دستورياً أحاط فيه القرارات الرئاسية بحصانة قضائية، مما أثار موجة احتجاجات واسعة من قِبل القوى المدنية والمعارضة. وكذلك فشلت حكومة مرسي اقتصادياً في تحسين الأحوال التي يعاني منها الناس.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">ثالثاً: 30 يونيو 2013 – ثورة "التصحيح"</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>📋 1. أسباق الانهيار والتحشيد</h4>
+      <p>قاد تحرك مدني ضخم أسفر عن تشكيل حركة <strong>"تمرد"</strong> نجحت في الحصول على توقيعات أكثر من 30 مليون مصري يطالبون بسقوط مرسي وإجراء انتخابات مبكرة، ووجود جيش في الشارع.</p>
+    </div>
+    <div class="bio-card">
+      <h4>⚡ 2. تدخل الجيش وخارطة الطريق</h4>
+      <p>في 30 يونيو 2013 نزل الملايين إلى الشارع في مظاهرات حاشدة في مختلف أنحاء مصر. في 3 يوليو 2013 أعلن <strong>الفريق أول عبد الفتاح السيسي</strong> عزل مرسي ووقف العمل بالدستور وتشكيل حكومة انتقالية جديدة.</p>
+    </div>
+  </div>
+
+  <div class="decorative-h3">رابعاً: الجدل حول توصيف الأحداث</div>
+  <div class="bio-grid">
+    <div class="bio-card">
+      <h4>🔄 مرحلة الانتقال السياسي</h4>
+      <p>بعد الثالث من يوليو 2013:</p>
+      <ul>
+        <li>فبراير 2014: انتخابات رئاسية.</li>
+        <li>يونيو 2014: فوز السيسي بنسبة 96.9%.</li>
+        <li>مارس 2014: انتخابات برلمانية.</li>
+        <li>يناير 2014: الاستفتاء على الدستور الجديد.</li>
+      </ul>
+    </div>
+    <div class="bio-card">
+      <h4>⚖️ تباين التقييمات والمواقف</h4>
+      <p>يسجل هذا الفصل كيف تباينت تقييمات الأحداث المصرية بشكل حاد وواسع. اعتبرتها الحركة الوطنية المصرية انتزاعاً لمكتسبات الثورة وتحقيقاً لمطالبها. لكن الاتجاه الآخر (ولو قلة) وعدة منظمات حقوقية عدّها انقلاباً على شرعية انتخابية لا تزال محل جدل وخلاف حتى اليوم.</p>
+    </div>
+  </div>
+
+  <div class="ztona-box">
+    <strong>🔥 زتونة الفصل الثامن والتاسع (حفظ سريع):</strong><br>
+    • 25 يناير 2011: شرارة تونسية + غضب متراكم + 28 يناير "جمعة الغضب".<br>
+    • 11 فبراير 2011: تنحي مبارك ← المجلس العسكري ← انتخابات 2012.<br>
+    • مرسي (2012-2013): 53.7% ← إعلان دستوري مثير للجدل ← تدهور اقتصادي.<br>
+    • تمرد: 30 مليون توقيع ← 30 يونيو 2013 (ملايين في الشارع).<br>
+    • 3 يوليو 2013: السيسي يُعلن عزل مرسي ← خارطة طريق ← دستور يناير 2014 ← رئاسة السيسي يونيو 2014.<br>
+    • الجدل: ثورة تصحيح × انقلاب على الشرعية ← تباين الآراء حتى اليوم.
+  </div>
+
+  <div class="quiz-section">
+    <h3>📋 اختبر نفسك – الفصل الثامن والتاسع</h3>
+    <div id="q8"></div>
+    <button class="dark-toggle" id="chk8" style="margin-top:18px;">✅ تحقق</button>
+    <div id="fb8" class="quiz-feedback"></div>
+  </div>
+
+  <!-- FINAL EXAM -->
+  <div class="quiz-section" style="border:2px solid var(--gold);">
+    <h3>🏆 الاختبار الشامل – جميع الفصول (20 سؤال)</h3>
+    <div id="qfinal"></div>
+    <button class="dark-toggle" id="chkfinal" style="margin-top:18px;background:var(--accent);">✅ تحقق من الإجابات</button>
+    <div id="fbfinal" class="quiz-feedback"></div>
+  </div>
+</section>
+
+</div><!-- end container -->
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="footer-main">
+  <div class="footer-inner">
+    <span class="footer-brand-name">『 ÄḶ.ḊЁḶṚ 』<br>&<br>『 Ḷ.Ö.Ṛ.Ḋ 』</span>
+    <br><br><hr style="border-color:rgba(212,168,69,0.3);"><br>
+    <div class="footer-tagline">شُرحً فًصُوٌلَ مًرآجًعًهّ آلَتٌآرِيَخّ · آلَصّفُ آلَثًآلَثً آلَثًآنِوٌيَ 2026</div>
+    <div class="footer-divider"></div>
+    <div class="footer-buttons">
+      <a href="https://wa.me/+201557326736?text=ازيك+يا+『 ÄḶ.ḊЁḶṚ 』+كونت+عايز/ه+حاجه+عن+التطبيق" target="_blank" class="footer-btn">تٌوٌآصّلَ مًعٌ 『 ÄḶ.ḊЁḶṚ 』 وٌتٌسِآبً 📨</a>
+      <a href="https://t.me/al_delr_2" target="_blank" class="footer-btn">تٌوٌآصّلَ مًعٌ 『 ÄḶ.ḊЁḶṚ 』 تٌيَلَيَجّرآمً 📩</a>
+    </div>
+    <br><hr style="border-color:rgba(212,168,69,0.2);"><br>
+    <div class="footer-buttons">
+      <a href="https://wa.me/+201221143060?text=ازيك+يا+​『 Ḷ.Ö.Ṛ.Ḋ 』+كونت+عايز/ه+حاجه+عن+التطبيق+او+الويب+سايد+بتاع+المواد" target="_blank" class="footer-btn">تٌوٌآصّلَ مًعٌ 『 Ḷ.Ö.Ṛ.Ḋ 』 وٌتٌسِآبً 📨</a>
+      <a href="https://t.me/hkrroy" target="_blank" class="footer-btn">تٌوٌآصّلَ مًعٌ 『 Ḷ.Ö.Ṛ.Ḋ 』 تٌيَلَيَجّرآمً 📩</a>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="footer-copy">
+      جّمًيَعٌ آلَحًقُوٌقُ مًحًفُوٌظُهّ لَـ 
+      <span style="color:var(--gold);">『 ÄḶ.ḊЁḶṚ 』 & 『 Ḷ.Ö.Ṛ.Ḋ 』</span> 2026©.<br>
+      صّمًمً لَمًسِآعٌدٍةّ طِلَبً تٌآرِيَخّ ثًآنِوٌيَ عٌآمً · بًآلَتٌوٌفُيَقُ لَلَجّمًيَعٌ
+    </div>
+  </div>
+</footer>
+
+<!-- ============================= JAVASCRIPT ============================= -->
+<script>
+(function(){
+  // Dark Mode
+  const darkToggle=document.getElementById('darkModeToggle');
+  if(darkToggle)darkToggle.addEventListener('click',()=>{
+    document.body.classList.toggle('dark');
+    darkToggle.innerHTML=document.body.classList.contains('dark')?'☀️ وضع نهاري':'🌙 وضع ليلي';
+  });
+
+  // Progress Bar
+  window.addEventListener('scroll',()=>{
+    const winScroll=document.documentElement.scrollTop;
+    const height=document.documentElement.scrollHeight-window.innerHeight;
+    const bar=document.getElementById('progressBar');
+    if(bar)bar.style.width=(winScroll/height)*100+'%';
+  });
+
+  // Search
+  const si=document.getElementById('searchInput');
+  const sb=document.getElementById('searchBtn');
+  const sr=document.getElementById('searchResults');
+  function doSearch(){
+    const term=si.value.trim();
+    if(sr){sr.innerHTML='';sr.style.display='none';}
+    if(!term)return;
+    document.querySelectorAll('.highlight').forEach(el=>{
+      const p=el.parentNode;p.replaceChild(document.createTextNode(el.textContent),el);p.normalize();
+    });
+    const container=document.querySelector('.container');if(!container)return;
+    const walker=document.createTreeWalker(container,NodeFilter.SHOW_TEXT,null);
+    const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+    const matches=[];
+    nodes.forEach(node=>{
+      if(node.parentElement.tagName==='SCRIPT'||node.parentElement.classList?.contains('highlight'))return;
+      const regex=new RegExp(`(${term})`,'gi');
+      if(regex.test(node.textContent)){
+        const span=document.createElement('span');
+        span.innerHTML=node.textContent.replace(regex,`<mark class="highlight" style="background:var(--gold);color:#000;border-radius:3px;padding:0 2px;">$1</mark>`);
+        node.parentNode.replaceChild(span,node);
+        const sec=span.closest('.chapter,.bio-card,p');
+        if(sec&&!matches.includes(sec))matches.push(sec);
+      }
+    });
+    if(matches.length&&sr){
+      sr.style.display='block';
+      matches.slice(0,8).forEach((s,i)=>{
+        const li=document.createElement('li');
+        li.textContent=(s.classList.contains('chapter')?s.querySelector('h2')?.textContent:s.textContent.slice(0,60))||`نتيجة ${i+1}`;
+        li.addEventListener('click',()=>{s.scrollIntoView({behavior:'smooth',block:'center'});sr.style.display='none';});
+        sr.appendChild(li);
+      });
+    }
+  }
+  if(sb){sb.addEventListener('click',doSearch);si.addEventListener('keypress',e=>{if(e.key==='Enter')doSearch();});}
+
+  // Quiz
+  function buildQuiz(id,qs){
+    const c=document.getElementById(id);if(!c)return;
+    let h='';
+    qs.forEach((q,i)=>{
+      h+=`<div class="quiz-question">${i+1}. ${q.q}</div><div class="quiz-options">`;
+      q.opts.forEach((o,j)=>h+=`<label><input type="radio" name="${id}_${i}" value="${j}"> ${o}</label>`);
+      h+=`</div>`;
+    });
+    c.innerHTML=h;
+  }
+  function checkQuiz(qs,id,fbId){
+    let score=0;
+    qs.forEach((q,i)=>{
+      const sel=document.querySelector(`input[name="${id}_${i}"]:checked`);
+      if(sel&&parseInt(sel.value)===q.ans)score++;
+    });
+    const fb=document.getElementById(fbId);if(!fb)return;
+    let msg=`نتيجتك: ${score} / ${qs.length}`;
+    if(score===qs.length)msg+=' 🏆 ممتاز!';
+    else if(score>=qs.length*0.7)msg+=' 👍 جيد جداً!';
+    else if(score>=qs.length*0.5)msg+=' 📚 مقبول. راجع الفصل.';
+    else msg+=' 📖 راجع الفصل مرة أخرى.';
+    fb.textContent=msg;
+  }
+
+  // =========== أسئلة الفصول ===========
+  const Q1=[
+    {q:'ما هو الدافع الأساسي للحملة الفرنسية على مصر؟',opts:['حب مصر','ضرب المصالح البريطانية وطريق الهند','الجهل التاريخي','تعليم المصريين'],ans:1},
+    {q:'في أي تاريخ وصلت الحملة إلى الإسكندرية؟',opts:['مايو 1798','2 يوليو 1798','أغسطس 1798','يناير 1799'],ans:1},
+    {q:'ما اسم التكتيك العسكري الذي استخدمه نابليون في معركة إمبابة؟',opts:['المثلث','المربعات','الدائرة','الهجوم الجانبي'],ans:1},
+    {q:'من قاد الأسطول البريطاني في معركة أبو قير البحرية؟',opts:['ويلنجتون','كرومر','نيلسون','دوفرين'],ans:2},
+    {q:'في أي شهر وعام انسحبت القوات الفرنسية من مصر؟',opts:['يناير 1800','مارس 1801','سبتمبر 1801','يوليو 1802'],ans:2}
+  ];
+  const Q2=[
+    {q:'في أي عام وصل محمد علي إلى الحكم في مصر؟',opts:['1798','1801','1805','1811'],ans:2},
+    {q:'ما اسم العملية التي قضى بها محمد علي على المماليك؟',opts:['حرب الجهاد','مذبحة القلعة','انقلاب القاهرة','معركة المجانين'],ans:1},
+    {q:'ما هو المشروع الذي بناه محمد علي لتطوير الري؟',opts:['قناة السويس','القناطر الخيرية','سد النهضة','خزان أسوان'],ans:1},
+    {q:'ما اسم الخبير الفرنسي الذي أسلم وعمل مع محمد علي في تحديث الجيش؟',opts:['دوفرين','نالينو','سليمان باشا الفرنساوي','كرومر'],ans:2},
+    {q:'ما اسم مدرسة الترجمة التي أنشأها محمد علي؟',opts:['مدرسة الهندسة','مدرسة الطب','مدرسة الألسن','مدرسة الزراعة'],ans:2}
+  ];
+  const Q3=[
+    {q:'من قاد الثورة العرابية؟',opts:['إسماعيل صدقي','أحمد عرابي','سعد زغلول','عمر مكرم'],ans:1},
+    {q:'ما المقولة الشهيرة للخديوي توفيق في مواجهة المظاهرين؟',opts:['"لن أسمح لكم"','"ما أنتم أحرار؟"','"الجيش للدفاع لا للسياسة"','"مصر للمصريين"'],ans:1},
+    {q:'في أي معركة هُزم عرابي وانتهت به الثورة؟',opts:['أبو قير','إمبابة','التل الكبير','الإسماعيلية'],ans:2},
+    {q:'ما اسم أول معتمد بريطاني في مصر بعد الاحتلال؟',opts:['دوفرين','نيلسون','كرومر','ملنر'],ans:2},
+    {q:'ما هي "سياسة الجلنزة"؟',opts:['سياسة الترحيل','تعيين مستشارين إنجليز في كل وزارة','سياسة التعليم الإنجليزي','حل الجيش المصري'],ans:1}
+  ];
+  const Q4=[
+    {q:'في أي تاريخ أُعلنت الحماية البريطانية على مصر؟',opts:['1882','1914','1919','1922'],ans:1},
+    {q:'من كان يُسمى الخديوي الذي خُلع بعد إعلان الحماية؟',opts:['فؤاد الأول','حسين كامل','عباس حلمي الثاني','توفيق'],ans:2},
+    {q:'من قاد الوفد المصري وطالب بالاستقلال بعد الحرب العالمية الأولى؟',opts:['أحمد عرابي','محمد علي','سعد زغلول','مصطفى النحاس'],ans:2},
+    {q:'كم كانت عدد التحفظات التي احتفظت بها بريطانيا في تصريح 1922؟',opts:['اثنان','ثلاثة','أربعة','خمسة'],ans:2},
+    {q:'في أي شهر وعام صدر أول دستور حديث لمصر؟',opts:['يناير 1921','أبريل 1923','يونيو 1924','مارس 1925'],ans:1}
+  ];
+  const Q5=[
+    {q:'في أي عام بدأ الاحتلال الفرنسي للجزائر؟',opts:['1815','1820','1830','1848'],ans:2},
+    {q:'من قاد المقاومة الجزائرية ضد الاحتلال الفرنسي؟',opts:['علي باي','الأمير عبد القادر','الحاج علي','عمر المختار'],ans:1},
+    {q:'ما اسم المعاهدة التي فرضت الحماية الفرنسية على تونس؟',opts:['معاهدة فرساي','معاهدة باردو','معاهدة برلين','معاهدة مدريد'],ans:1},
+    {q:'ما الاتفاق الدولي الذي أعطى فرنسا "حرية التصرف" في المغرب؟',opts:['سايكس-بيكو','الوديّ الدويّ (Entente Cordiale)','مؤتمر برلين','سان ريمو'],ans:1},
+    {q:'في أي عام تم تقسيم المشرق العربي بموجب اتفاقية سايكس-بيكو؟',opts:['1914','1916','1918','1920'],ans:1}
+  ];
+  const Q6=[
+    {q:'في أي مؤتمر تم تقسيم الأراضي العثمانية بعد الحرب العالمية الأولى؟',opts:['مؤتمر برلين','مؤتمر سان ريمو','مؤتمر فرساي','مؤتمر القاهرة'],ans:1},
+    {q:'في أي عام احتلت بريطانيا عدن؟',opts:['1820','1839','1856','1882'],ans:1},
+    {q:'ما الذريعة التي استخدمتها بريطانيا للتدخل في الخليج العربي؟',opts:['حماية التجار','مكافحة القرصنة وتجارة الرقيق','الدفاع عن الإسلام','بناء الموانئ'],ans:1},
+    {q:'في أي عام انقسمت ممتلكات سلطنة عُمان بضغط بريطاني؟',opts:['1839','1856','1861','1891'],ans:2},
+    {q:'ما أهم دافع استراتيجي للتوسع البريطاني في المشرق والخليج؟',opts:['تعليم الشعوب','تأمين طريق الهند','نشر المسيحية','بناء المستعمرات'],ans:1}
+  ];
+  const Q7=[
+    {q:'في أي عام أُسست اللجنة العربية العليا للفلسطينيين؟',opts:['1929','1936','1947','1948'],ans:1},
+    {q:'من كان يترأس اللجنة العربية العليا؟',opts:['أحمد حلمي','الحاج أمين الحسيني','عبد الخالق الحسيني','موسى كاظم الحسيني'],ans:1},
+    {q:'في أي عام قامت ثورة الضباط الأحرار في مصر؟',opts:['1948','1950','1952','1956'],ans:2},
+    {q:'ما أبرز قرارات ثورة يوليو 1952 الاقتصادية؟',opts:['بناء السد العالي فقط','الإصلاح الزراعي وتأميم قناة السويس','فتح السوق الحرة','بيع الشركات الحكومية'],ans:1},
+    {q:'في أي عام تأسست الجمهورية العربية المتحدة (الوحدة مع سوريا)؟',opts:['1955','1958','1960','1962'],ans:1}
+  ];
+  const Q8=[
+    {q:'ما الشرارة التي ألهبت ثورة 25 يناير 2011؟',opts:['اغتيال سياسي','سقوط نظام بن علي في تونس','أزمة اقتصادية حادة','إغلاق الجامعات'],ans:1},
+    {q:'في أي تاريخ أعلن مبارك تنحيه عن الحكم؟',opts:['25 يناير 2011','28 يناير 2011','11 فبراير 2011','30 يونيو 2013'],ans:2},
+    {q:'ما نسبة أصوات محمد مرسي في الانتخابات الرئاسية 2012؟',opts:['48.7%','53.7%','62%','71%'],ans:1},
+    {q:'ما اسم حركة جمع التوقيعات التي مهدت لثورة 30 يونيو؟',opts:['ثورة','كفاية','تمرد','وطن'],ans:2},
+    {q:'من أعلن عزل مرسي في 3 يوليو 2013؟',opts:['عدلي منصور','محمد البرادعي','الفريق أول عبد الفتاح السيسي','عمر سليمان'],ans:2}
+  ];
+  const QFINAL=[
+    {q:'ما هو تكتيك نابليون في معركة إمبابة؟',opts:['الفرسان','المربعات','الدروع','الاستسلام'],ans:1},
+    {q:'من أسس الدولة المصرية الحديثة؟',opts:['إسماعيل','عرابي','محمد علي باشا','سعد زغلول'],ans:2},
+    {q:'ما اسم حادثة تصفية المماليك عام 1811؟',opts:['مذبحة سيناء','مذبحة القلعة','مذبحة إمبابة','مذبحة أبو قير'],ans:1},
+    {q:'من قاد الثورة العرابية؟',opts:['عمر مكرم','سعد زغلول','أحمد عرابي','مصطفى النحاس'],ans:2},
+    {q:'ما اسم أول معتمد بريطاني في مصر؟',opts:['ملنر','دوفرين','كرومر','نيلسون'],ans:2},
+    {q:'في أي عام أعلنت بريطانيا الحماية على مصر؟',opts:['1882','1900','1914','1919'],ans:2},
+    {q:'من زعيم ثورة 1919؟',opts:['محمد علي','عرابي','سعد زغلول','الناصر'],ans:2},
+    {q:'كم عدد التحفظات في تصريح فبراير 1922؟',opts:['اثنان','ثلاثة','أربعة','خمسة'],ans:2},
+    {q:'في أي عام صدر أول دستور مصري حديث؟',opts:['1919','1922','1923','1930'],ans:2},
+    {q:'في أي عام احتلت فرنسا الجزائر؟',opts:['1820','1830','1840','1850'],ans:1},
+    {q:'ما اسم معاهدة الحماية الفرنسية على تونس؟',opts:['معاهدة باريس','معاهدة باردو','معاهدة ليون','معاهدة مرسيليا'],ans:1},
+    {q:'متى تمت اتفاقية سايكس-بيكو؟',opts:['1914','1916','1918','1920'],ans:1},
+    {q:'أين احتلت بريطانيا أول موطئ قدم في الخليج العربي؟',opts:['الكويت','البحرين','عدن','عُمان'],ans:2},
+    {q:'متى أُسست اللجنة العربية العليا للفلسطينيين؟',opts:['1929','1936','1939','1945'],ans:1},
+    {q:'في أي عام قامت ثورة يوليو في مصر؟',opts:['1948','1950','1952','1956'],ans:2},
+    {q:'ما أبرز قرار اقتصادي اتخذه جمال عبد الناصر عام 1956؟',opts:['بيع قناة السويس','تأميم قناة السويس','بناء السد العالي','الإصلاح الزراعي'],ans:1},
+    {q:'متى أعلن مبارك تنحيه عن الحكم؟',opts:['25 يناير','28 يناير','11 فبراير 2011','3 يوليو'],ans:2},
+    {q:'ما اسم حركة التوقيعات قبيل 30 يونيو 2013؟',opts:['كفاية','ثورة','تمرد','وطن'],ans:2},
+    {q:'من أعلن عزل مرسي في 3 يوليو 2013؟',opts:['عدلي منصور','محمد البرادعي','السيسي','عمر سليمان'],ans:2},
+    {q:'ما لقب محمد علي؟',opts:['فاتح مصر','مؤسس مصر الحديثة','محرر مصر','بطل مصر'],ans:1}
+  ];
+
+  buildQuiz('q1',Q1);buildQuiz('q2',Q2);buildQuiz('q3',Q3);buildQuiz('q4',Q4);
+  buildQuiz('q5',Q5);buildQuiz('q6',Q6);buildQuiz('q7',Q7);buildQuiz('q8',Q8);
+  buildQuiz('qfinal',QFINAL);
+
+  document.getElementById('chk1')?.addEventListener('click',()=>checkQuiz(Q1,'q1','fb1'));
+  document.getElementById('chk2')?.addEventListener('click',()=>checkQuiz(Q2,'q2','fb2'));
+  document.getElementById('chk3')?.addEventListener('click',()=>checkQuiz(Q3,'q3','fb3'));
+  document.getElementById('chk4')?.addEventListener('click',()=>checkQuiz(Q4,'q4','fb4'));
+  document.getElementById('chk5')?.addEventListener('click',()=>checkQuiz(Q5,'q5','fb5'));
+  document.getElementById('chk6')?.addEventListener('click',()=>checkQuiz(Q6,'q6','fb6'));
+  document.getElementById('chk7')?.addEventListener('click',()=>checkQuiz(Q7,'q7','fb7'));
+  document.getElementById('chk8')?.addEventListener('click',()=>checkQuiz(Q8,'q8','fb8'));
+  document.getElementById('chkfinal')?.addEventListener('click',()=>checkQuiz(QFINAL,'qfinal','fbfinal'));
+})();
+</script>
+</body>
+</html>
